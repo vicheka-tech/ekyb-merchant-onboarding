@@ -1,0 +1,457 @@
+{
+  "people": [
+    {
+      "key": "sophea",
+      "idType": "national_id",
+      "idNumber": "010245678",
+      "fullName": "CHAN SOPHEA",
+      "khmerName": "ចាន់ សុភា",
+      "sex": "F",
+      "dob": "1992-03-14",
+      "expiry": "2031-03-14",
+      "address": "Toul Kork, Phnom Penh",
+      "file": "id-chan-sophea.png"
+    },
+    {
+      "key": "vannak",
+      "idType": "national_id",
+      "idNumber": "020398451",
+      "fullName": "KEO VANNAK",
+      "khmerName": "កែវ វណ្ណៈ",
+      "sex": "M",
+      "dob": "1985-07-02",
+      "expiry": "2029-07-02",
+      "address": "Chamkarmon, Phnom Penh",
+      "file": "id-keo-vannak.png"
+    },
+    {
+      "key": "sreymom",
+      "idType": "national_id",
+      "idNumber": "030512984",
+      "fullName": "LIM SREYMOM",
+      "khmerName": "លឹម ស្រីមុំ",
+      "sex": "F",
+      "dob": "1988-11-20",
+      "expiry": "2030-11-20",
+      "address": "Svay Dangkum, Siem Reap",
+      "file": "id-lim-sreymom.png"
+    },
+    {
+      "key": "dara",
+      "idType": "national_id",
+      "idNumber": "040677123",
+      "fullName": "SOK DARA",
+      "khmerName": "សុខ ដារ៉ា",
+      "sex": "M",
+      "dob": "1990-01-05",
+      "expiry": "2030-01-05",
+      "address": "Sen Sok, Phnom Penh",
+      "file": "id-sok-dara.png",
+      "tampered": true
+    },
+    {
+      "key": "rithy",
+      "idType": "passport",
+      "idNumber": "N01234567",
+      "fullName": "PHAN RITHY",
+      "khmerName": "ផាន់ ឫទ្ធី",
+      "sex": "M",
+      "dob": "1983-05-27",
+      "expiry": "2032-05-26",
+      "address": "Kampot",
+      "file": "passport-phan-rithy.png"
+    },
+    {
+      "key": "bopha",
+      "idType": "national_id",
+      "idNumber": "050834210",
+      "fullName": "NGUON BOPHA",
+      "khmerName": "ងួន បុប្ផា",
+      "sex": "F",
+      "dob": "1979-09-09",
+      "expiry": "2028-09-09",
+      "address": "Daun Penh, Phnom Penh",
+      "file": "id-nguon-bopha.png"
+    }
+  ],
+  "mocRegistry": [
+    {
+      "registrationNumber": "00012345",
+      "name": "ANGKOR FRESH MART CO., LTD.",
+      "type": "Private Limited Company",
+      "status": "Active",
+      "incorporated": "2019-06-11",
+      "address": "No. 45, St. 271, Toul Tompoung, Chamkarmon, Phnom Penh",
+      "taxId": "K001-901234567",
+      "directors": [
+        "KEO VANNAK"
+      ],
+      "shareholders": [
+        {
+          "name": "KEO VANNAK",
+          "percent": 60
+        },
+        {
+          "name": "LIM SREYMOM",
+          "percent": 40
+        }
+      ]
+    },
+    {
+      "registrationNumber": "00067890",
+      "name": "MEKONG TRADING CO., LTD.",
+      "type": "Private Limited Company",
+      "status": "Active",
+      "incorporated": "2017-02-20",
+      "address": "No. 12, Preah Sisowath Quay, Daun Penh, Phnom Penh",
+      "taxId": "K001-902345678",
+      "directors": [
+        "CHEA VUTHY"
+      ],
+      "shareholders": [
+        {
+          "name": "CHEA VUTHY",
+          "percent": 70
+        },
+        {
+          "name": "MEAS SOKUN",
+          "percent": 30
+        }
+      ]
+    },
+    {
+      "registrationNumber": "00054321",
+      "name": "GOLDEN LOTUS IMPORT CO., LTD.",
+      "type": "Private Limited Company",
+      "status": "Struck off",
+      "incorporated": "2015-09-01",
+      "address": "No. 88, Mao Tse Toung Blvd, Boeung Keng Kang, Phnom Penh",
+      "taxId": "K001-903456789",
+      "directors": [
+        "KEO VANNAK"
+      ],
+      "shareholders": [
+        {
+          "name": "KEO VANNAK",
+          "percent": 100
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "file": "moc-angkor-fresh-mart.png",
+      "kind": "moc_certificate",
+      "businessName": "ANGKOR FRESH MART CO., LTD.",
+      "registrationNumber": "00012345",
+      "issued": "2019-06-11"
+    },
+    {
+      "file": "patent-angkor-fresh-mart.png",
+      "kind": "patent_certificate",
+      "businessName": "ANGKOR FRESH MART CO., LTD.",
+      "taxId": "K001-901234567",
+      "owner": "KEO VANNAK",
+      "validUntil": "2027-03-31",
+      "issued": "2026-03-15"
+    },
+    {
+      "file": "moc-mekong-trading.png",
+      "kind": "moc_certificate",
+      "businessName": "MEKONG TRADING CO., LTD.",
+      "registrationNumber": "00067890",
+      "issued": "2017-02-20"
+    },
+    {
+      "file": "patent-mekong-trading.png",
+      "kind": "patent_certificate",
+      "businessName": "MEKONG TRADING CO., LTD.",
+      "taxId": "K001-902345678",
+      "owner": "CHEA VUTHY",
+      "validUntil": "2027-03-31",
+      "issued": "2026-03-10"
+    },
+    {
+      "file": "moc-golden-lotus.png",
+      "kind": "moc_certificate",
+      "businessName": "GOLDEN LOTUS IMPORT CO., LTD.",
+      "registrationNumber": "00054321",
+      "issued": "2015-09-01"
+    },
+    {
+      "file": "patent-golden-lotus.png",
+      "kind": "patent_certificate",
+      "businessName": "GOLDEN LOTUS IMPORT CO., LTD.",
+      "taxId": "K001-903456789",
+      "owner": "KEO VANNAK",
+      "validUntil": "2027-03-31",
+      "issued": "2026-03-02"
+    },
+    {
+      "file": "patent-kampot-pepper-cafe.png",
+      "kind": "patent_certificate",
+      "businessName": "KAMPOT PEPPER CAFE",
+      "taxId": "E108-123456789",
+      "owner": "PHAN RITHY",
+      "validUntil": "2027-03-31",
+      "issued": "2026-03-20"
+    },
+    {
+      "file": "patent-glow-beauty-salon.png",
+      "kind": "patent_certificate",
+      "businessName": "GLOW BEAUTY SALON",
+      "taxId": "E108-234567891",
+      "owner": "CHAN SOPHEA",
+      "validUntil": "2025-03-31",
+      "issued": "2024-03-18"
+    },
+    {
+      "file": "patent-phone-fix-plus.png",
+      "kind": "patent_certificate",
+      "businessName": "PHONE FIX PLUS",
+      "taxId": "E108-345678912",
+      "owner": "CHAN SOPHEA",
+      "validUntil": "2027-03-31",
+      "issued": "2026-03-05",
+      "tampered": true
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "NGUON BOPHA",
+      "dob": "1979-09-09",
+      "list": "Internal fraud watchlist",
+      "reason": "Linked to a 2024 merchant fraud case"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Market seller, clean",
+      "type": "individual",
+      "expect": "Approved instantly, KHQR shown",
+      "files": [
+        "id-chan-sophea.png"
+      ]
+    },
+    {
+      "title": "Café with patent + passport",
+      "type": "registered_shop",
+      "expect": "Approved instantly",
+      "files": [
+        "patent-kampot-pepper-cafe.png",
+        "passport-phan-rithy.png"
+      ]
+    },
+    {
+      "title": "Company with a 40% co-owner",
+      "type": "company",
+      "expect": "Waits for co-owner, then approved instantly",
+      "files": [
+        "moc-angkor-fresh-mart.png",
+        "patent-angkor-fresh-mart.png",
+        "id-keo-vannak.png",
+        "id-lim-sreymom.png (co-owner)"
+      ]
+    },
+    {
+      "title": "Applicant isn't a director",
+      "type": "company",
+      "expect": "Goes to ops review",
+      "files": [
+        "moc-mekong-trading.png",
+        "patent-mekong-trading.png",
+        "id-keo-vannak.png"
+      ]
+    },
+    {
+      "title": "Company struck off at MOC",
+      "type": "company",
+      "expect": "Goes to ops review",
+      "files": [
+        "moc-golden-lotus.png",
+        "patent-golden-lotus.png",
+        "id-keo-vannak.png"
+      ]
+    },
+    {
+      "title": "Edited ID card",
+      "type": "individual",
+      "expect": "Goes to ops review",
+      "files": [
+        "id-sok-dara.png"
+      ]
+    },
+    {
+      "title": "Expired patent certificate",
+      "type": "registered_shop",
+      "expect": "Goes to ops review",
+      "files": [
+        "patent-glow-beauty-salon.png",
+        "id-chan-sophea.png"
+      ]
+    },
+    {
+      "title": "Edited patent certificate",
+      "type": "registered_shop",
+      "expect": "Goes to ops review",
+      "files": [
+        "patent-phone-fix-plus.png",
+        "id-chan-sophea.png"
+      ]
+    },
+    {
+      "title": "Watchlist hit",
+      "type": "individual",
+      "expect": "Goes to ops review",
+      "files": [
+        "id-nguon-bopha.png"
+      ]
+    }
+  ],
+  "seedPeople": [
+    {
+      "key": "seed0",
+      "idType": "national_id",
+      "idNumber": "110200300",
+      "fullName": "HENG PISEY",
+      "khmerName": "ហេង ពិសី",
+      "sex": "F",
+      "dob": "1994-02-11",
+      "expiry": "2029-02-11",
+      "address": "Phnom Penh",
+      "file": "seed/id-heng-pisey.png"
+    },
+    {
+      "key": "seed1",
+      "idType": "national_id",
+      "idNumber": "110208219",
+      "fullName": "SOK CHANTHA",
+      "khmerName": "សុខ ចន្ថា",
+      "sex": "F",
+      "dob": "1987-06-30",
+      "expiry": "2030-06-30",
+      "address": "Kandal",
+      "file": "seed/id-sok-chantha.png"
+    },
+    {
+      "key": "seed2",
+      "idType": "national_id",
+      "idNumber": "110216138",
+      "fullName": "MEAS SREYNICH",
+      "khmerName": "មាស ស្រីនិច",
+      "sex": "F",
+      "dob": "1996-12-03",
+      "expiry": "2031-12-03",
+      "address": "Phnom Penh",
+      "file": "seed/id-meas-sreynich.png"
+    },
+    {
+      "key": "seed3",
+      "idType": "national_id",
+      "idNumber": "110224057",
+      "fullName": "CHHUN RATHA",
+      "khmerName": "ឈុន រដ្ឋា",
+      "sex": "M",
+      "dob": "1984-04-18",
+      "expiry": "2032-04-18",
+      "address": "Battambang",
+      "file": "seed/id-chhun-ratha.png"
+    },
+    {
+      "key": "seed4",
+      "idType": "national_id",
+      "idNumber": "110231976",
+      "fullName": "KIM SOKHENG",
+      "khmerName": "គឹម សុខហេង",
+      "sex": "M",
+      "dob": "1991-08-22",
+      "expiry": "2029-08-22",
+      "address": "Siem Reap",
+      "file": "seed/id-kim-sokheng.png"
+    },
+    {
+      "key": "seed5",
+      "idType": "national_id",
+      "idNumber": "110239895",
+      "fullName": "TEP SOPHAL",
+      "khmerName": "ទេព សុផល",
+      "sex": "M",
+      "dob": "1980-10-09",
+      "expiry": "2030-10-09",
+      "address": "Kampong Cham",
+      "file": "seed/id-tep-sophal.png"
+    },
+    {
+      "key": "seed6",
+      "idType": "national_id",
+      "idNumber": "110247814",
+      "fullName": "LY SREYLEAK",
+      "khmerName": "លី ស្រីល័ក្ខ",
+      "sex": "F",
+      "dob": "1993-01-27",
+      "expiry": "2031-01-27",
+      "address": "Phnom Penh",
+      "file": "seed/id-ly-sreyleak.png"
+    },
+    {
+      "key": "seed7",
+      "idType": "national_id",
+      "idNumber": "110255733",
+      "fullName": "OUK VIBOL",
+      "khmerName": "អ៊ុក វិបុល",
+      "sex": "M",
+      "dob": "1989-03-15",
+      "expiry": "2032-03-15",
+      "address": "Takeo",
+      "file": "seed/id-ouk-vibol.png"
+    },
+    {
+      "key": "seed8",
+      "idType": "national_id",
+      "idNumber": "110263652",
+      "fullName": "SAN DAVY",
+      "khmerName": "សាន ដាវី",
+      "sex": "F",
+      "dob": "1995-07-07",
+      "expiry": "2029-07-07",
+      "address": "Kampot",
+      "file": "seed/id-san-davy.png"
+    },
+    {
+      "key": "seed9",
+      "idType": "national_id",
+      "idNumber": "110271571",
+      "fullName": "PICH CHANNARY",
+      "khmerName": "ពេជ្រ ចាន់ណារី",
+      "sex": "F",
+      "dob": "1986-09-19",
+      "expiry": "2030-09-19",
+      "address": "Preah Sihanouk",
+      "file": "seed/id-pich-channary.png"
+    },
+    {
+      "key": "seed10",
+      "idType": "national_id",
+      "idNumber": "110279490",
+      "fullName": "YIM SOKUNTHEA",
+      "khmerName": "យឹម សុគន្ធា",
+      "sex": "F",
+      "dob": "1990-11-11",
+      "expiry": "2031-11-11",
+      "address": "Phnom Penh",
+      "file": "seed/id-yim-sokunthea.png"
+    },
+    {
+      "key": "seed11",
+      "idType": "national_id",
+      "idNumber": "110287409",
+      "fullName": "NOV PHEAKDEY",
+      "khmerName": "នៅ ភក្តី",
+      "sex": "M",
+      "dob": "1992-05-05",
+      "expiry": "2032-05-05",
+      "address": "Svay Rieng",
+      "file": "seed/id-nov-pheakdey.png"
+    }
+  ]
+}

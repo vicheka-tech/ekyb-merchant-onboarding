@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef3ff;
+  --color-brand-100: #dbe5ff;
+  --color-brand-200: #b8caff;
+  --color-brand-500: #2f5bd8;
+  --color-brand-600: #2347b8;
+  --color-brand-700: #1b3893;
+  --color-brand-800: #152c73;
+  --color-brand-900: #0f1f52;
+  --color-khqr: #e1232e;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body { background: #f5f7fb; color: #0f172a; }
+body { -webkit-tap-highlight-color: transparent; }
+
+@keyframes slide-down { from { transform: translateY(-120%); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+.animate-slide-down { animation: slide-down .35s cubic-bezier(.2,.9,.3,1.2) both; }
+@keyframes pop { from { transform: scale(.85); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+.animate-pop { animation: pop .4s cubic-bezier(.2,.9,.3,1.3) both; }
+@keyframes scanline { 0% { top: 8% } 50% { top: 88% } 100% { top: 8% } }
+.scanline { animation: scanline 2.4s ease-in-out infinite; }
+
+/* Development only: keep Next.js error badges and pop-ups off the screen. Errors still show in the terminal and the browser console. */
+nextjs-portal { display: none; }
