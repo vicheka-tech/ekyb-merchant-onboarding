@@ -11,8 +11,9 @@ function linkify(s: string) {
 export default function SmsOutbox() {
   useNow(10000);
   const [msgs, setMsgs] = useState<Msg[]>([]);
+  const [error, setError] = useState("");
   useEffect(() => {
-    const load = () => fetch("/api/sms", { cache: "no-store" }).then((r) => r.json()).then((r) => setMsgs(r.messages ?? []));
+    const load = () => fetch("/api/sms", { cache: "no-store" }).then((r) => r.json()).then((r) => { setMsgs(r.messages ?? []); setError(r.error ?? ""); }).catch(() => {});
     load();
     const t = setInterval(load, 3000);
     return () => clearInterval(t);
@@ -29,7 +30,7 @@ export default function SmsOutbox() {
             <p className="mt-1 text-sm">{linkify(m.body)}</p>
           </li>
         ))}
-        {!msgs.length && <li className="text-slate-400">No messages yet.</li>}
+        {!msgs.length && <li className="text-slate-400">{error || "No messages yet."}</li>}
       </ul>
     </div>
   );
